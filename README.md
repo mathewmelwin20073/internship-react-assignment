@@ -4,10 +4,15 @@ Movie search app built with Vite, React, TypeScript, MVVM, OMDb API, Firebase Au
 
 This README lists the prompts used to build the application, in order.
 
-## React Compiler
+## 1. Project setup
+###Initialize app
+Initialize a new React application using Vite, React, and TypeScript.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Use functional components only.
 
+Do not install any UI library.
+
+Do not add any movie functionality yet.
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
